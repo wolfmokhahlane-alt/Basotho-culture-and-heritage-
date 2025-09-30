@@ -1,0 +1,110 @@
+h1 {
+  text-align: center;
+  color: #054766;
+  margin: 20px 0;
+}
+
+body {
+  background-color: #e5f4fd;
+  margin: 0;
+}
+
+
+.navbar ul{
+	list-style-type: none;
+	background-color: #ebebcd;
+	padding: 0px;
+	margin: 0px;
+	overflow: hidden;
+
+
+}
+
+.navbar li {
+  float: left;
+}
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: #98f1ca;
+}
+
+/* Grid container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Grid items */
+.item {
+  border: 2px solid #d0f5b8;
+  border-radius: 15px;
+  text-align: center;
+  padding: 15px;
+  background-color: #f4f7ec;
+  font-size: 15px;
+  font-family: monospace;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item:nth-child(even) {
+  background-color: #f4f7ec;
+}
+
+
+/* Images */
+.item img {
+  width: 80%;
+  max-width: 250px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  transition: transform 0.5s ease;
+  margin-top: 10px;
+}
+
+.item img:hover {
+  transform: scale(1.1);
+}
+
+
+input{
+	 width: 20%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+
+}
+
+input:hover{
+	border-color: #d9fee9;
+}
+
+button{
+	border-radius: 0px;
+}
+
+p{
+	text-align: center;
+  border: 3px solid #d0f5b8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  height: auto;
+  width: auto; 
+}
+
+
+h2{
+  color: #054766;
+}
+
